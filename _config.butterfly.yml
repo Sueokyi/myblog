@@ -1,0 +1,32 @@
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  关于: /about/ || fas fa-user
+
+cover:
+  enable: true
+  default_cover:
+    - https://w.wallhaven.cc/full/85/85y2p1.jpg
+
+wordCount:
+  enable: true
+  postWordCount: true
+  min2read: true
+  totalCount: true
+
+math:
+  enable: true
+  per_page: true
+  katex:
+    enable: true
+    copy_tex: true
+  mathjax:
+    enable: false
+
+footer:
+  owner:
+    enable: true
+    since: 2024
+  custom_text: Made with ❤️
